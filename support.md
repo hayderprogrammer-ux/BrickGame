@@ -1,1 +1,1 @@
-for support please email hayder.programmer@gmail.com
+For support please use the information provided in the app to contact for support.
